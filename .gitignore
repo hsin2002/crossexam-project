@@ -1,4 +1,5 @@
 .env
+test.txt
 key.txt
 __pycache__/
 *.pyc
